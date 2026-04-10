@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "AI Tutor — Learn Step-by-Step",
+  description:
+    "An AI-powered tutor that explains concepts step-by-step, detects your weak topics, and creates personalised mini quizzes.",
 };
 
 export default function RootLayout({
